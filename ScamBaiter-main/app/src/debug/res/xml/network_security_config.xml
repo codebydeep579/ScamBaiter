@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    DEBUG BUILDS ONLY. This file lives in src/debug/ and is never merged into a release APK.
+
+    Android has blocked cleartext HTTP by default since API 28. During development the backend
+    runs on a laptop at something like http://192.168.1.5:8000/, which is exactly the traffic
+    that block is meant to stop — so it has to be permitted, but only here.
+
+    A release build has no networkSecurityConfig at all and therefore keeps the platform
+    default: HTTPS only. Deploy the backend behind TLS and nothing about the app changes.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

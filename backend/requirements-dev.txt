@@ -1,0 +1,8 @@
+# Test-only dependencies. Kept out of requirements.txt so a deployment does not
+# install a test framework into the production image.
+#
+# Always run the suite as `python -m pytest`, never bare `pytest` — the bare name
+# can resolve to a pytest installed outside the virtualenv, which then imports
+# from the wrong site-packages and reports "No module named 'fastapi'".
+-r requirements.txt
+pytest>=8.0

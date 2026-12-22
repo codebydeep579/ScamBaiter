@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+      §10 rename. The launcher label, the manifest label and every user-facing mention now read
+      ScamBaiter. The package stays com.phishguard so nothing about signing or install identity
+      changes; only what the user sees is renamed.
+    -->
+    <string name="app_name">ScamBaiter</string>
+    <string name="app_tagline">Real-time link defence</string>
+    <string name="share_target_label">Check with ScamBaiter</string>
+    <string name="process_text_label">Check with ScamBaiter</string>
+
+    <!-- Risk levels -->
+    <string name="risk_safe">SAFE</string>
+    <string name="risk_suspicious">SUSPICIOUS</string>
+    <string name="risk_dangerous">DANGEROUS</string>
+    <string name="warning_headline_safe">This link looks fine</string>
+    <string name="warning_headline_suspicious">Be careful with this link</string>
+    <string name="warning_headline_dangerous">Phishing threat blocked</string>
+
+    <!-- Home -->
+    <string name="shield_status_label">System shield status</string>
+    <string name="shield_active">Active &amp; monitoring</string>
+    <string name="shield_inactive">Not intercepting links</string>
+    <string name="scan_qr_title">Scan a QR code</string>
+    <string name="scan_qr_body">Check any QR code — website or UPI payment — before it can do anything.</string>
+    <string name="role_banner_title">ScamBaiter is not your default browser</string>
+    <string name="role_banner_body">Until you set it, links tapped in other apps skip the check entirely and this app does nothing.</string>
+    <string name="fix_now">Fix this</string>
+    <string name="settings">Settings</string>
+    <string name="history">History</string>
+    <string name="scan_failed">Scan failed: %1$s</string>
+    <string name="empty_qr">Empty QR code detected.</string>
+
+    <!-- Home dashboard -->
+    <string name="dashboard_label">Protection so far</string>
+    <string name="stat_placeholder">—</string>
+    <string name="stat_links_checked">Links checked</string>
+    <string name="stat_threats_blocked">Threats blocked</string>
+    <string name="last_block_none">No threats blocked yet.</string>
+    <string name="last_block_recent">Last blocked: %1$s</string>
+    <string name="last_sync_never">Threat list: never synced yet</string>
+    <string name="last_sync_at">Threat list updated %1$s</string>
+    <string name="last_sync_just_now">Threat list updated just now</string>
+
+    <!-- QR refund framing question -->
+    <string name="refund_check_title">Before you pay</string>
+    <string name="refund_check_body">Were you told this QR code would give you money — a refund, cashback, a prize or a reward?</string>
+    <string name="refund_check_yes">Yes, I was told that</string>
+    <string name="refund_check_no">No, I am paying someone</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_1_title">Every link, checked first</string>
+    <string name="onboard_1_body">When you tap a link in any app, ScamBaiter checks it on your phone before your browser opens it. Safe links open straight away. Dangerous ones stop here.\n\nThe check is entirely offline — nothing about your browsing leaves the device.</string>
+    <string name="onboard_2_title">QR codes and UPI payments</string>
+    <string name="onboard_2_body">Scan a code and ScamBaiter reads it before your payment app does: who is being paid, and exactly how much leaves your account.\n\nScanning a QR code can never give you money. If someone says it is a refund, it is a scam.</string>
+    <string name="onboard_3_title">One thing to switch on</string>
+    <string name="onboard_3_body">To check links from other apps, Android needs ScamBaiter set as your default browser. It does not replace your browser — safe links are handed straight to the one you already use.\n\nWithout this, the app cannot intercept anything.</string>
+    <string name="onboard_next">Next</string>
+    <string name="onboard_set_default">Set as default browser</string>
+    <string name="onboard_skip">Skip</string>
+    <string name="onboard_later">Maybe later</string>
+    <string name="onboard_step">Step %1$d of %2$d</string>
+    <string name="role_granted">ScamBaiter is now checking your links.</string>
+    <string name="pick_scambaiter_as_browser">Choose "Browser app", then pick ScamBaiter.</string>
+    <string name="could_not_open_settings">Could not open settings. Go to Settings → Apps → Default apps → Browser app.</string>
+
+    <!-- Warning screen -->
+    <string name="threat_details">Why this was flagged</string>
+    <string name="risk_score_of">Risk score %1$d / 100</string>
+    <string name="generic_reason">• Safety score %1$d/100.\n• Potential social engineering or malicious content.</string>
+    <string name="go_back_to_safety">Go back to safety</string>
+    <string name="open_in_sandbox">Open in safe sandbox preview</string>
+    <string name="advanced_options_closed">Advanced options ▾</string>
+    <string name="advanced_options_open">Advanced options ▴</string>
+    <string name="open_anyway">Open anyway in browser</string>
+    <string name="open_anyway_dangerous">Open anyway (not recommended)</string>
+    <string name="open_anyway_confirm">Tap again to confirm</string>
+    <string name="trust_this_site">I trust this site — stop asking</string>
+    <string name="now_trusting">Now trusting %1$s</string>
+    <string name="report_this_link">Help others — report this link</string>
+    <string name="reported_thanks">Reported. Thank you.</string>
+    <string name="resolving_link">Resolving where this shortened link really goes…</string>
+    <string name="resolving_failed">Could not resolve the link. Judging the shortener only.</string>
+    <string name="resolved_to">Resolved to %1$s</string>
+    <string name="no_browser_found">No browser found to open this link.</string>
+    <string name="open_link_in_browser">Open link in browser</string>
+    <string name="cannot_check_link">Cannot check this link (%1$s).</string>
+    <string name="no_link_in_shared_text">No link found in the shared text.</string>
+    <string name="no_link_in_selection">No link found in the selected text.</string>
+
+    <!-- UPI -->
+    <string name="upi_headline_dangerous">Do not pay this</string>
+    <string name="upi_headline_suspicious">Check this payment carefully</string>
+    <string name="upi_headline_check">Confirm this payment</string>
+    <string name="upi_amount_label">Leaving your account</string>
+    <string name="upi_amount_open_label">Amount</string>
+    <string name="upi_amount_open">You choose the amount</string>
+    <string name="upi_paying_label">Paying</string>
+    <string name="upi_name_label">Who they claim to be</string>
+    <string name="upi_no_vpa">No UPI ID in this code</string>
+    <string name="upi_no_name">Not stated</string>
+    <string name="upi_handle_known">@%1$s is a recognised bank handle</string>
+    <string name="upi_handle_unknown">@%1$s is not a UPI handle we recognise</string>
+    <string name="upi_no_specific_findings">Nothing specific was flagged, but check the UPI ID and amount above before paying.</string>
+    <string name="upi_note">Note on the code: %1$s</string>
+    <string name="upi_pay_anyway">Continue to pay</string>
+    <string name="upi_pay_anyway_dangerous">Pay anyway (not recommended)</string>
+    <string name="upi_pay_anyway_confirm">Tap again to confirm</string>
+    <string name="upi_cancel">Cancel — do not pay</string>
+    <string name="upi_choose_app">Pay using</string>
+    <string name="upi_no_app">No UPI app found on this phone.</string>
+    <string name="upi_unreadable">That QR code is not a readable UPI payment.</string>
+    <string name="upi_report">Report this UPI ID</string>
+
+    <!-- Sandbox -->
+    <string name="sandbox_banner">Preview only — never enter passwords, OTPs or payment details on this screen.</string>
+    <string name="sandbox_badge">SANDBOXED</string>
+    <string name="sandbox_close">✕</string>
+    <string name="sandbox_bad_scheme">That address cannot be previewed.</string>
+    <string name="sandbox_download_blocked">Download blocked. The sandbox never saves files.</string>
+    <string name="sandbox_blocked_scheme">Blocked a "%1$s" link. The sandbox only loads web pages.</string>
+    <string name="sandbox_ssl_error">This site\'s security certificate is invalid. Loading stopped.</string>
+
+    <!-- Settings -->
+    <string name="settings_browser_title">Default browser</string>
+    <string name="settings_browser_body">Safe links are handed straight to this browser.</string>
+    <string name="set_default_browser">Set ScamBaiter as default browser</string>
+    <string name="role_status_held">ScamBaiter is your default browser — interception is on.</string>
+    <string name="role_status_missing">Not your default browser — links are not being intercepted.</string>
+    <string name="no_browsers_found">No other browser found on this device.</string>
+    <string name="pick_a_browser">Pick which browser safe links should open in.</string>
+    <string name="browser_selected">Safe links will open in %1$s.</string>
+
+    <string name="settings_network_title">Network features</string>
+    <string name="enhanced_checking">Enhanced checking (sends links for verification)</string>
+    <string name="enhanced_checking_body">Looks up how old a domain is. This sends the domain name — never the full address — to a public registry lookup. Off by default.</string>
+    <string name="enhanced_on_explain">Domain names will now be sent to a public RDAP registry. Full addresses are never sent.</string>
+    <string name="contribute_reports">Contribute reports</string>
+    <string name="contribute_reports_body">Shares the domain and a hash of dangerous links so other users are warned. The full address is only ever sent if you press "Help others" on a specific link.</string>
+    <string name="reporting_off_cleared">Reporting off. Anything still queued has been deleted.</string>
+
+    <string name="settings_privacy_title">Your install ID</string>
+    <string name="install_id_none">Not created yet — no reports have been sent.</string>
+    <string name="install_id_value">%1$s…</string>
+    <string name="install_id_body">A random value created on this device, not any hardware or account identifier. Reset it any time to unlink future reports from past ones.</string>
+    <string name="reset_install_id">Reset install ID</string>
+    <string name="reset_install_id_explain">A new random ID is generated. Reports sent from now on cannot be linked to earlier ones.</string>
+    <string name="install_id_reset_done">New install ID generated.</string>
+
+    <string name="settings_allowlist_title">Sites you trust</string>
+    <string name="txt_allowlist_empty">You have not trusted any sites yet.</string>
+    <string name="revoke">Remove</string>
+    <string name="clear_allowlist">Clear trusted sites</string>
+    <string name="clear_allowlist_explain">All trusted sites are removed and will be checked again.</string>
+
+    <string name="settings_blocklist_title">Community blocklist</string>
+    <string name="blocklist_empty">Not synced yet.</string>
+    <string name="blocklist_count">%1$d reported indicators stored on this device.</string>
+    <string name="sync_now">Sync now</string>
+    <string name="sync_requested">Sync requested.</string>
+
+    <!-- History -->
+    <string name="history_title">Checked links</string>
+    <string name="txt_history_empty">Nothing checked yet. Tap a link in any app and it will appear here.</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_history_explain">The local log of checked links is deleted. This log never leaves your device.</string>
+    <string name="history_meta">%1$s · %2$s · %3$s</string>
+    <string name="unknown_domain">(no domain)</string>
+    <plurals name="threats_blocked">
+        <item quantity="one">%1$d threat blocked</item>
+        <item quantity="other">%1$d threats blocked</item>
+    </plurals>
+
+    <!-- Generic -->
+    <string name="reset">Reset</string>
+    <string name="clear">Clear</string>
+    <string name="close">Close</string>
+
+    <!-- ============================================================
+         Section 2: language toggle.
+
+         Every finding the engines produce has a reason code; these are the localized templates
+         keyed by that code (see Localization.kt). The engines themselves stay pure Kotlin and keep
+         emitting English in Result.warnings for reporting/history — the UI renders from
+         Result.details instead, so translating a finding never means touching scoring logic.
+         ============================================================ -->
+
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_body">Changes the language of the warning screens. Takes effect on the next warning — no restart needed.</string>
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिन्दी</string>
+    <string name="language_changed">Warnings will now show in English.</string>
+
+    <string name="bullet_prefix">• %1$s</string>
+    <string name="blocklist_kind_upi">UPI ID</string>
+    <string name="blocklist_kind_site">site</string>
+
+    <!-- PhishingEngine findings -->
+    <string name="reason_insecure_http">Insecure Connection: The link uses unencrypted HTTP protocol.</string>
+    <string name="reason_ip_domain">IP Domain: Uses raw numerical IP address instead of domain name.</string>
+    <string name="reason_shortened">Masked Link: Uses a link shortener to hide destination website.</string>
+    <string name="reason_brand_spoof">Brand Spoofing: Contains official trademark \'%1$s\' but is hosted on an unofficial server.</string>
+    <string name="reason_typosquat">Typosquatting: Domain mimics verified brand \'%1$s\' using typos.</string>
+    <string name="reason_homograph_brand">Lookalike Brand: \'%1$s\' is a visual imitation of \'%2$s\' (%3$s) built from substituted characters.</string>
+    <string name="reason_urgency">Deceptive Keywords: URL paths use security/urgency words to trick you.</string>
+    <string name="reason_random_domain">Random Generated Domain: Characters in domain look scripted/random.</string>
+    <string name="reason_subdomains">Excessive Subdomains: Domain stacks nested parts to mask target.</string>
+    <string name="reason_at_symbol">Deceptive Credentials: URL uses \'@\' to force browser redirection.</string>
+    <string name="reason_punycode">IDN Homograph Attack: Obfuscates text using Cyrillic/non-English script mappings. This address really reads \'%1$s\'.</string>
+    <string name="reason_risky_tld">High-Risk Domain TLD: The extension \'.%1$s\' is statistically associated with malware and spam.</string>
+    <plurals name="reason_new_domain">
+        <item quantity="one">Brand New Domain: Registered %1$d day ago. Almost every phishing site is less than a month old.</item>
+        <item quantity="other">Brand New Domain: Registered %1$d days ago. Almost every phishing site is less than a month old.</item>
+    </plurals>
+    <plurals name="reason_blocklist">
+        <item quantity="one">Reported by %1$d other user. This %2$s is on the ScamBaiter community blocklist (%3$s).</item>
+        <item quantity="other">Reported by %1$d other users. This %2$s is on the ScamBaiter community blocklist (%3$s).</item>
+    </plurals>
+
+    <!-- UpiGuard findings -->
+    <string name="reason_upi_money_direction">Scanning a QR code never gives you money — it only sends money. If someone told you this is a refund, cashback or prize, it is a scam.</string>
+    <string name="reason_upi_invalid_vpa">Malformed UPI ID: \'%1$s\' is not a valid VPA. A genuine UPI ID looks like name@bank.</string>
+    <string name="reason_upi_unknown_handle">Unrecognised bank handle \'@%1$s\'. This is not one of the UPI handles we know about — check it against the app your payee says they use.</string>
+    <plurals name="reason_upi_blocklisted_vpa">
+        <item quantity="one">Reported by %1$d other user. This UPI ID is on the ScamBaiter community blocklist (%2$s).</item>
+        <item quantity="other">Reported by %1$d other users. This UPI ID is on the ScamBaiter community blocklist (%2$s).</item>
+    </plurals>
+    <string name="reason_upi_refund_keywords">The payee or the note mentions %1$s. Money is leaving your account, not arriving in it.</string>
+    <string name="reason_upi_refund_framing">You said this code was presented as a refund, cashback or prize. A UPI QR code cannot credit you. This is a debit request.</string>
+    <string name="reason_upi_no_payee_name">No payee name in the code, so there is nothing to check the UPI ID against. Confirm who \'%1$s\' is before paying.</string>
+    <string name="reason_upi_large_amount">Large amount: %1$s will leave your account in one tap.</string>
+    <string name="reason_upi_embedded_url">The code also carries a link (%1$s) that scores %2$s on its own.</string>
+
+    <!-- ============================================================
+         Scam call screening (Android 10+ only).
+         ============================================================ -->
+
+    <string name="onboard_4_title">Scam calls, screened too</string>
+    <string name="onboard_4_body">The same community list that flags scam links also holds phone numbers other people have reported.\n\nScamBaiter can check an incoming call against it before your phone rings. By default it warns you and lets the call through — it does not block anything until you turn that on yourself.\n\nOnly one app on a phone can screen calls. If you already use Truecaller or a dialer with spam protection, Android will ask you to switch.</string>
+    <string name="onboard_screen_calls">Screen scam calls</string>
+
+    <string name="settings_calls_title">Scam call screening</string>
+    <string name="call_role_held">On — incoming calls are being checked</string>
+    <string name="call_role_missing">Off — calls are not being checked</string>
+    <string name="enable_call_screening">Turn on call screening</string>
+    <string name="call_role_change">Change call screening app</string>
+    <string name="call_role_unavailable">This device does not offer call screening to other apps.</string>
+    <string name="call_role_granted">ScamBaiter is now screening your calls.</string>
+
+    <string name="auto_block_calls">Block reported numbers automatically</string>
+    <string name="auto_block_calls_body">Off by default. A reported caller still rings your phone, and you get a notification saying it was reported, so you decide.</string>
+    <string name="auto_block_calls_explain">With this on, a call from a reported number is rejected before your phone rings.\n\nThe list is built from what other users report, so it can be wrong. If a number is reported by mistake, a real call — from a bank, a hospital, a delivery — would be rejected and you would only find out by checking History afterwards.\n\nLeaving this off still warns you about every reported caller.</string>
+    <string name="auto_block_calls_accept">Block them automatically</string>
+
+    <string name="call_channel_name">Scam call alerts</string>
+    <string name="call_channel_description">Shown when an incoming call matches a reported scam number.</string>
+    <string name="call_warned_title">Reported scam number calling</string>
+    <string name="call_warned_body">%1$s has been reported by %2$d people as a scam number. The call was allowed through — you decide whether to answer.</string>
+    <string name="call_blocked_title">Scam call blocked</string>
+    <string name="call_blocked_body">%1$s was rejected. It has been reported by %2$d people as a scam number.</string>
+    <string name="call_reported_by">• Reported by %1$d other users as a scam caller.</string>
+
+    <!-- Debug-only demo seeding. Never visible in a release build. -->
+    <string name="debug_seed_number">DEBUG: add a test scam number</string>
+    <string name="debug_seed_explain">Inserts a number straight into the local blocklist, bypassing the backend. Debug builds only.</string>
+    <string name="debug_seed_hint">e.g. +91 98765 43210</string>
+    <string name="debug_seed_add">Add to blocklist</string>
+    <string name="debug_seed_done">Added %1$s to the local blocklist.</string>
+    <string name="debug_seed_rejected">That does not look like a dialable number.</string>
+    <string name="debug_seed_failed">Could not write to the blocklist.</string>
+
+    <string name="debug_seed_test">Test lookup</string>
+    <string name="debug_test_match">MATCH — screening would fire</string>
+    <string name="debug_test_no_match">NO MATCH — screening would let it ring</string>
+    <string name="debug_test_result">Entered: %1$s\nNormalised: %2$s\nPhone entries in list: %3$d\n\n%4$s</string>
+
+    <!-- AI second opinion. Off by default; see Prefs.Snapshot.aiAnalysisEnabled. -->
+    <string name="explain_in_detail">Explain this in detail</string>
+    <string name="ai_thinking">Asking the AI…</string>
+    <string name="ai_unavailable">Detailed explanation isn\'t available right now.</string>
+    <string name="ai_tactic">Tactic: %1$s</string>
+    <string name="ai_disclaimer">Written by an AI. It can be wrong — the checks above run on your phone and do not depend on it.</string>
+    <string name="ai_analysis">AI explanations</string>
+    <string name="ai_analysis_body">Adds an \"Explain this in detail\" button to warning screens. Nothing is sent until you tap it.</string>
+    <string name="ai_analysis_explain">Every other check in ScamBaiter runs on your phone, offline.\n\nThis one does not. When you tap \"Explain this in detail\" on a warning, that link is sent to our server, which asks Google\'s Gemini to explain it in plain language.\n\nOnly the one link you tapped is sent, and only at that moment. Turning this on does not send anything by itself.</string>
+    <string name="ai_analysis_accept">Turn on</string>
+
+</resources>

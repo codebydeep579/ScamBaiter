@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Debug-only manifest overlay. The manifest merger applies this on top of src/main's manifest
+    for the debug variant only, so the release APK is untouched.
+
+    Its single job is to point at the debug network security config, which permits cleartext HTTP
+    so the phone can reach a backend running on a laptop over Wi-Fi. src/main declares no
+    networkSecurityConfig, so this adds the attribute rather than overriding one.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application android:networkSecurityConfig="@xml/network_security_config" />
+</manifest>

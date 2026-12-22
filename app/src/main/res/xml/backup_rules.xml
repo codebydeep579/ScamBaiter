@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Backup policy (API 30 and below).
+
+  The link history, the community blocklist and the install ID are all excluded. History is a log
+  of everything the user tapped; putting it in a cloud backup would move that off the device by a
+  route the user never agreed to, which contradicts the "history never leaves your device" claim
+  in Settings. The install ID is excluded so restoring onto a second device does not silently
+  merge two devices' reports under one identifier.
+-->
+<full-backup-content>
+    <exclude domain="database" path="scambaiter.db" />
+    <exclude domain="database" path="scambaiter.db-shm" />
+    <exclude domain="database" path="scambaiter.db-wal" />
+    <exclude domain="file" path="datastore/" />
+</full-backup-content>

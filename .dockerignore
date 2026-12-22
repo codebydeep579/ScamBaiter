@@ -1,0 +1,27 @@
+# The image needs backend/ and nothing else. Everything below would be copied
+# into the build context, slowing every build, for no benefit.
+
+app/
+gradle/
+gradlew
+gradlew.bat
+build.gradle.kts
+settings.gradle.kts
+gradle.properties
+local.properties
+.gradle/
+.idea/
+.git/
+*.pptx
+*.apk
+*.zip
+*.md
+
+# Never let a local key or database reach the image, even by accident.
+backend/.env
+backend/*.db
+backend/.venv/
+backend/venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+      Hindi for the two warning screens (WarningActivity, UpiWarningActivity) and the language
+      setting itself. Scope is deliberate: these are the screens where a Hindi-first user is making
+      a decision under pressure, so they are the ones worth translating first. Everything not
+      overridden here falls back to values/strings.xml in English, which is correct behaviour, not
+      a gap — Android resolves per-string.
+
+      Translation notes for the proofreader:
+        - Loanwords are used where Indian users actually say them: लिंक, वेबसाइट, डोमेन, बैंक,
+          रिफंड, कैशबैक, स्कैन, ऐप. Writing शुद्ध Hindi equivalents (जैसे "जालसंपर्क" for link)
+          would be more "correct" and much less understandable.
+        - Technical tokens stay in Latin script: UPI, HTTP, IP, QR, OTP. These are read as
+          acronyms, not words.
+        - Tone is direct and slightly informal (आप, not आपका माननीय). A warning that reads like a
+          government notice gets dismissed.
+        - The danda (।) is used as the sentence terminator throughout, not the period.
+    -->
+
+    <!-- Risk levels -->
+    <string name="risk_safe">सुरक्षित</string>
+    <string name="risk_suspicious">संदिग्ध</string>
+    <string name="risk_dangerous">खतरनाक</string>
+    <string name="warning_headline_safe">यह लिंक ठीक लग रहा है</string>
+    <string name="warning_headline_suspicious">इस लिंक से सावधान रहें</string>
+    <string name="warning_headline_dangerous">फ़िशिंग का खतरा रोका गया</string>
+
+    <!-- Language setting -->
+    <string name="settings_language_title">भाषा</string>
+    <string name="settings_language_body">चेतावनी स्क्रीन की भाषा बदलती है। अगली चेतावनी से लागू होगी — ऐप दोबारा खोलने की ज़रूरत नहीं।</string>
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिन्दी</string>
+    <string name="language_changed">अब चेतावनियाँ हिन्दी में दिखेंगी।</string>
+
+    <!-- Warning screen chrome -->
+    <string name="threat_details">यह क्यों पकड़ा गया</string>
+    <string name="risk_score_of">जोखिम स्कोर %1$d / 100</string>
+    <string name="generic_reason">• सुरक्षा स्कोर %1$d/100।\n• इसमें धोखाधड़ी या नुकसान पहुँचाने वाली सामग्री हो सकती है।</string>
+    <string name="go_back_to_safety">वापस जाएँ</string>
+    <string name="open_in_sandbox">सुरक्षित प्रीव्यू में खोलें</string>
+    <string name="advanced_options_closed">और विकल्प ▾</string>
+    <string name="advanced_options_open">और विकल्प ▴</string>
+    <string name="open_anyway">फिर भी ब्राउज़र में खोलें</string>
+    <string name="open_anyway_dangerous">फिर भी खोलें (सलाह नहीं दी जाती)</string>
+    <string name="open_anyway_confirm">पक्का करने के लिए दोबारा टैप करें</string>
+    <string name="trust_this_site">मुझे इस साइट पर भरोसा है — दोबारा मत पूछो</string>
+    <string name="now_trusting">%1$s पर अब भरोसा किया जा रहा है</string>
+    <string name="report_this_link">दूसरों की मदद करें — इस लिंक की शिकायत करें</string>
+    <string name="reported_thanks">शिकायत दर्ज हो गई। धन्यवाद।</string>
+    <string name="resolving_link">देखा जा रहा है कि यह छोटा लिंक असल में कहाँ ले जाता है…</string>
+    <string name="resolving_failed">लिंक का पता नहीं लगाया जा सका। सिर्फ़ शॉर्टनर के आधार पर आँका गया है।</string>
+    <string name="resolved_to">यह ले जाता है %1$s पर</string>
+    <string name="no_browser_found">इस लिंक को खोलने के लिए कोई ब्राउज़र नहीं मिला।</string>
+
+    <!-- UPI screen chrome -->
+    <string name="upi_headline_dangerous">यह भुगतान मत कीजिए</string>
+    <string name="upi_headline_suspicious">यह भुगतान ध्यान से जाँचें</string>
+    <string name="upi_headline_check">इस भुगतान की पुष्टि करें</string>
+    <string name="upi_amount_label">आपके खाते से जाएँगे</string>
+    <string name="upi_amount_open_label">रकम</string>
+    <string name="upi_amount_open">रकम आप तय करेंगे</string>
+    <string name="upi_paying_label">पैसे जा रहे हैं</string>
+    <string name="upi_name_label">खुद को बता रहे हैं</string>
+    <string name="upi_no_vpa">इस कोड में कोई UPI आईडी नहीं है</string>
+    <string name="upi_no_name">नाम नहीं बताया गया</string>
+    <string name="upi_handle_known">@%1$s एक पहचाना हुआ बैंक हैंडल है</string>
+    <string name="upi_handle_unknown">@%1$s को हम UPI हैंडल के तौर पर नहीं पहचानते</string>
+    <string name="upi_no_specific_findings">कुछ खास गड़बड़ नहीं मिली, फिर भी पैसे भेजने से पहले ऊपर दी गई UPI आईडी और रकम जाँच लें।</string>
+    <string name="upi_note">कोड पर लिखा नोट: %1$s</string>
+    <string name="upi_pay_anyway">भुगतान जारी रखें</string>
+    <string name="upi_pay_anyway_dangerous">फिर भी भुगतान करें (सलाह नहीं दी जाती)</string>
+    <string name="upi_pay_anyway_confirm">पक्का करने के लिए दोबारा टैप करें</string>
+    <string name="upi_cancel">रद्द करें — पैसे मत भेजें</string>
+    <string name="upi_choose_app">इससे भुगतान करें</string>
+    <string name="upi_no_app">इस फ़ोन में कोई UPI ऐप नहीं मिला।</string>
+    <string name="upi_unreadable">यह QR कोड पढ़ने लायक UPI भुगतान नहीं है।</string>
+    <string name="upi_report">इस UPI आईडी की शिकायत करें</string>
+
+    <!-- Findings: PhishingEngine -->
+    <string name="bullet_prefix">• %1$s</string>
+    <string name="blocklist_kind_upi">UPI आईडी</string>
+    <string name="blocklist_kind_site">साइट</string>
+
+    <string name="reason_insecure_http">असुरक्षित कनेक्शन: यह लिंक बिना एन्क्रिप्शन वाले HTTP पर चलता है, इसलिए इस पर भरी गई जानकारी कोई और भी पढ़ सकता है।</string>
+    <string name="reason_ip_domain">डोमेन की जगह IP पता: यहाँ वेबसाइट का नाम नहीं, सीधे नंबर लिखे हैं। असली कंपनियाँ ऐसा नहीं करतीं।</string>
+    <string name="reason_shortened">छिपा हुआ लिंक: शॉर्टनर लगाकर असली वेबसाइट का पता छिपाया गया है।</string>
+    <string name="reason_brand_spoof">नकली ब्रांड: इसमें %1$s का नाम लिखा है, लेकिन यह उनकी आधिकारिक साइट नहीं है।</string>
+    <string name="reason_typosquat">मिलती-जुलती स्पेलिंग: यह डोमेन %1$s की नकल है, बस स्पेलिंग थोड़ी बदली हुई है।</string>
+    <string name="reason_homograph_brand">देखने में एक जैसा: %1$s असल में %2$s (%3$s) की नकल है — इसमें मिलते-जुलते दिखने वाले अक्षर बदल दिए गए हैं।</string>
+    <string name="reason_urgency">भरोसा जीतने वाले शब्द: लिंक में secure, verify, login जैसे शब्द जानबूझकर डाले गए हैं।</string>
+    <string name="reason_random_domain">बेतरतीब डोमेन: डोमेन के अक्षर किसी मशीन के बनाए हुए लगते हैं, किसी कंपनी के नाम जैसे नहीं।</string>
+    <string name="reason_subdomains">बहुत सारे हिस्से: असली पता छिपाने के लिए डोमेन में कई हिस्से जोड़े गए हैं।</string>
+    <string name="reason_at_symbol">धोखा देने वाला पता: लिंक में @ लगाकर आपको किसी और ही साइट पर भेजा जाएगा। असली पता @ के बाद वाला होता है।</string>
+    <string name="reason_punycode">नकली अक्षरों वाला पता: इसमें अंग्रेज़ी जैसे दिखने वाले दूसरी भाषाओं के अक्षर इस्तेमाल हुए हैं। असल में यह पता %1$s है।</string>
+    <string name="reason_risky_tld">जोखिम भरा डोमेन: .%1$s वाले पते अक्सर वायरस और स्पैम में इस्तेमाल होते हैं।</string>
+    <plurals name="reason_new_domain">
+        <item quantity="one">बिलकुल नया डोमेन: सिर्फ़ %1$d दिन पहले बना है। लगभग हर फ़िशिंग साइट एक महीने से कम पुरानी होती है।</item>
+        <item quantity="other">बिलकुल नया डोमेन: सिर्फ़ %1$d दिन पहले बना है। लगभग हर फ़िशिंग साइट एक महीने से कम पुरानी होती है।</item>
+    </plurals>
+    <plurals name="reason_blocklist">
+        <item quantity="one">%1$d और व्यक्ति ने इसकी शिकायत की है। यह %2$s ScamBaiter की कम्युनिटी ब्लॉकलिस्ट में है (%3$s)।</item>
+        <item quantity="other">%1$d और लोगों ने इसकी शिकायत की है। यह %2$s ScamBaiter की कम्युनिटी ब्लॉकलिस्ट में है (%3$s)।</item>
+    </plurals>
+
+    <!-- Findings: UpiGuard -->
+    <string name="reason_upi_money_direction">QR कोड स्कैन करने से आपको पैसे कभी नहीं मिलते — इससे सिर्फ़ पैसे भेजे जाते हैं। अगर किसी ने कहा है कि यह रिफंड, कैशबैक या इनाम है, तो यह धोखाधड़ी है।</string>
+    <string name="reason_upi_invalid_vpa">गलत UPI आईडी: %1$s सही UPI आईडी नहीं है। सही आईडी इस तरह दिखती है — name@bank।</string>
+    <string name="reason_upi_unknown_handle">अनजान बैंक हैंडल @%1$s। यह हमारी जानी-पहचानी UPI हैंडल की सूची में नहीं है — जिन्हें पैसे भेज रहे हैं, उनसे उनका ऐप पूछकर मिला लें।</string>
+    <plurals name="reason_upi_blocklisted_vpa">
+        <item quantity="one">%1$d और व्यक्ति ने इसकी शिकायत की है। यह UPI आईडी ScamBaiter की कम्युनिटी ब्लॉकलिस्ट में है (%2$s)।</item>
+        <item quantity="other">%1$d और लोगों ने इसकी शिकायत की है। यह UPI आईडी ScamBaiter की कम्युनिटी ब्लॉकलिस्ट में है (%2$s)।</item>
+    </plurals>
+    <string name="reason_upi_refund_keywords">पाने वाले के नाम या नोट में %1$s लिखा है। ध्यान रहे — पैसे आपके खाते से जा रहे हैं, आ नहीं रहे।</string>
+    <string name="reason_upi_refund_framing">आपने बताया कि यह कोड रिफंड, कैशबैक या इनाम बताकर दिया गया था। UPI QR कोड से आपके खाते में पैसे आ ही नहीं सकते। यह पैसे भेजने की रिक्वेस्ट है।</string>
+    <string name="reason_upi_no_payee_name">कोड में पाने वाले का नाम नहीं है, इसलिए UPI आईडी को किसी से मिलाकर देखने का कोई तरीका नहीं है। पैसे भेजने से पहले पक्का कर लें कि %1$s कौन है।</string>
+    <string name="reason_upi_large_amount">बड़ी रकम: एक टैप में %1$s आपके खाते से चले जाएँगे।</string>
+    <string name="reason_upi_embedded_url">इस कोड में एक लिंक भी छिपा है (%1$s), जो खुद %2$s श्रेणी में आता है।</string>
+
+    <!--
+      Translator notes:
+        explain_in_detail  — button label, keep it short enough for one line.
+        ai_disclaimer      — the point is that the AI is optional and fallible. Do not soften it.
+        \"लिंक\" and \"सर्वर\" are the words people actually use; do not replace them
+        with Sanskritised forms.
+    -->
+    <string name="explain_in_detail">विस्तार से समझाएँ</string>
+    <string name="ai_thinking">AI से पूछा जा रहा है…</string>
+    <string name="ai_unavailable">विस्तृत जानकारी अभी उपलब्ध नहीं है।</string>
+    <string name="ai_tactic">तरीका: %1$s</string>
+    <string name="ai_disclaimer">यह AI ने लिखा है। यह गलत भी हो सकता है — ऊपर की जाँच आपके फोन पर ही होती है और इस पर निर्भर नहीं है।</string>
+    <string name="ai_analysis">AI से समझाना</string>
+    <string name="ai_analysis_body">चेतावनी स्क्रीन पर \"विस्तार से समझाएँ\" बटन आ जाएगा। जब तक आप उसे दबाएँ नहीं, कुछ भी भेजा नहीं जाता।</string>
+    <string name="ai_analysis_explain">ScamBaiter की बाकी सभी जाँच आपके फोन पर ही, बिना इंटरनेट के होती हैं।\n\nयह नहीं। चेतावनी पर \"विस्तार से समझाएँ\" दबाने पर वह लिंक हमारे सर्वर पर जाता है, जो Google के Gemini से उसे सादी भाषा में समझाने को कहता है।\n\nसिर्फ वही एक लिंक भेजा जाता है, और सिर्फ उसी समय। इसे चालू करने से अपने आप कुछ नहीं भेजा जाता।</string>
+    <string name="ai_analysis_accept">चालू करें</string>
+
+</resources>

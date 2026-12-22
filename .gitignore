@@ -1,0 +1,40 @@
+# Build output
+build/
+app/build/
+.gradle/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local configuration — contains machine-specific SDK paths
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# Keystores — never commit signing material
+*.jks
+*.keystore
+
+# Working files that live beside the project but aren't part of it
+*.zip
+*.diff
+
+# Backend — the API key and the local database must never be committed
+backend/.env
+backend/*.db
+backend/.venv/
+backend/venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Slide deck — submitted through the hackathon portal, not tracked here.
+# Removed from the repo deliberately; keep it that way so `git add -A`
+# does not quietly re-add a 1.6 MB binary on someone else's machine.
+*.pptx
