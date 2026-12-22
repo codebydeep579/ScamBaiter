@@ -2,7 +2,7 @@
 
 **Track:** Cybersecurity, Digital Trust and Smart Surveillance
 **Problem statement:** 03-09 (IHCY9) — Autonomous Scam-Engagement & Infrastructure Mapping
-**IKIGAI 2026**, Acropolis Institute of Technology & Research, Indore
+**IKIGAI 2026**, Chameli Devi group of institutions, Indore
 
 An Android app that checks links, QR codes, UPI payment requests and phone calls **before** they can do harm — scoring them on the device, offline, in the gap between the tap and the browser.
 
