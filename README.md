@@ -174,4 +174,4 @@ Parts of this codebase were written with AI assistance. We understand the code w
 
 ## Team
 
-**[TEAM NAME]** — [MEMBER 1] · [MEMBER 2] · [MEMBER 3]
+**[TEAM NAME]** — [Diya Yaduwanshi] · [Deep Asrodia] · [Anjani Soni]
